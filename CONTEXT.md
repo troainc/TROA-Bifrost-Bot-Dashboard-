@@ -1,7 +1,8 @@
-# Public Repository Context
+# Public repository context
 
-This repository is the public-facing documentation and release-material home for TROA Bifrost Bot Dashboard. Runtime source is maintained in the private repository `TROA Bifrost Bot Dashboard - Closed (PVT)`.
+This is the public documentation repository for TROA Discord Master / Bifrost Bot Dashboard. Runtime implementation is proprietary and private. Public status now includes implemented community membership cards, feedback threads, repository notifications and scheduled Auto Poster workflows; see README.md and CHANGELOG.md for acceptance limits. No public installation package is supplied.
 
-The product is a self-hosted Discord bot and mobile-friendly dashboard for the TROA community guild. It does not integrate with Space Engineers or Torch. Public information must remain generic and contain no live deployment identifiers or secrets.
 
-Current public release status: no release assets have been published. Private Phase 1 foundation, Phase 2 moderation, temporary voice-room source, and a mobile dashboard manager for temporary rooms exists. Welcome and verification, role panels, broader community features, progression, backups, and general server role/channel controls remain planned. Dependency-backed builds, live Discord, deployment, and mobile acceptance remain open.
+## 2026-11-30 - Public changelog reconciliation
+
+Reconciled changelog and README with the existing public history through `58bdc3b4a1f3`; added the linked public commit index. Replace the October-only public status with a public-safe summary of the implemented Discord Master community, membership, feedback, GitHub notification and Auto Poster workflows described below. Documentation only: no runtime/source publication, release artifact replacement, deployment, configuration or data change. Validation for this update checks Markdown references, exact commit coverage and documentation-only scope; historical runtime test results are not rerun or enlarged.

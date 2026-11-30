@@ -1,17 +1,32 @@
-# TROA Bifrost Bot Dashboard
+# TROA Discord Master / Bifrost Bot Dashboard
 
-TROA Bifrost Bot Dashboard is planned as a self-hosted Discord community bot with a mobile-friendly web operations panel. The first deployment targets the TROA community guild and remains independent of Space Engineers and Torch.
+TROA Discord Master is the Discord community operations panel for The Realms of Asgard. It provides permission-aware administration and bot workflows through a responsive web workspace. It is independent of Space Engineers, Torch and the game-server Overseer panel.
 
-## Current status
+## Current implementation
 
-The private repository now contains the Phase 1 foundation, Phase 2 moderation source, and temporary voice-room source: Discord sign-in, live guild-role access checks, bot status, audit events, responsive dashboard pages, member search, warning/timeout/kick/ban, case history, slash-command moderation, disabled-by-default basic automod, join-to-create voice rooms, owner controls, and an administrator-only mobile dashboard room manager. This source has not completed dependency-backed builds, live guild acceptance, or phone-browser acceptance and is not available as a public install package.
+The private implementation includes moderation and case history, configurable automod and event logging, temporary voice-room management, welcome/verification and role panels, forms and tags, polls, suggestions, giveaways, reminders, calendar feeds and progression/leaderboards. Availability depends on the enabled features, bot permissions and the operator's current access.
 
-Welcome and verification flows, reaction-role panels, tickets, polls, suggestions, giveaways, reminders, leveling, reputation, leaderboards, configuration backup/restore, and general role/channel controls remain planned. Temporary room owner invites and ownership transfer are available through Discord slash commands in source. There is no public installation package or release yet. Features require successful builds plus Discord guild, deployment, security, and phone-browser acceptance before they can be called released.
+Recent additions documented through November 30, 2026:
 
-## Repository contents
+- **Community membership:** configurable join/leave messages and image cards, custom logos/backgrounds, selected channels, explicit previews/tests and saved settings used by actual events.
+- **Departure feedback:** optional DM invitations, visible delivery outcomes, staff-channel threads and role-controlled private replies. Discord may refuse post-departure DMs, including when no mutual server remains; the panel reports failures rather than claiming delivery.
+- **GitHub notifications:** public/private repository discovery, all-repository selection, channel ID or webhook routing, detailed commit/comment/release embeds, signed intake and operator-role controls. GitHub approval grants selected read/event access; this is not repository administration from Discord.
+- **Auto Poster:** custom or preset announcements with time zones, intervals, recurring schedules, start/end controls and delivery history. Approved destinations use a permitted bot or channel webhook, never an automated personal account.
+- **Posting names:** dedicated-bot usernames before invitation, per-server nicknames and a separate Discord application-name setting. **TROA Herald** is the suggested public posting name; Discord's app identification and admission rules remain intact.
 
-This public repository is limited to public-safe product documentation, changelog, and approved release material. Bot and dashboard source are maintained privately. Do not put tokens, OAuth secrets, live guild identifiers, role configuration, user data, or database exports here.
+The Discord workspace excludes retired Programs and First Contact surfaces. Separate support services are not configured or exposed through those retired routes.
 
-## Support and release notes
+## Validation and release status
 
-Release notes will identify the exact version, included features, setup requirements, and acceptance status. Review [CHANGELOG.md](CHANGELOG.md) before installation. No release is currently available.
+The latest naming implementation passed 165 source tests and 46 PostgreSQL-stage tests, including 18 focused Auto Poster cases, plus production-container readiness, assets, non-root permissions and configuration persistence checks. External providers are mocked in automated tests. Those results do not prove every real membership event, receiving-server permission, private-repository event, mobile interaction or Discord delivery.
+
+This public repository contains product documentation only; it does not provide a public installation package or the proprietary runtime source. Features should be tested with the operator's approved setup before being treated as accepted for that deployment. No new public binary is announced by this documentation update.
+
+## Documentation boundaries
+
+Bot/dashboard source and deployment inputs remain private. Do not submit tokens, webhook URLs, signing secrets, live guild/role/channel configuration, member records, private feedback or database exports to this repository.
+
+
+## Changelog and public history
+
+See the [changelog](CHANGELOG.md) for version/status notes and the [public commit index](CHANGELOG-COMMITS.md) for the exact history reviewed on November 30, 2026. Documentation updates do not by themselves publish or install a release.
