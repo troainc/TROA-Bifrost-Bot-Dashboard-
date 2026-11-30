@@ -1,13 +1,14 @@
 # Discord Master public commit index
 
-Reviewed November 30, 2026 through [f30c42ea7653](https://github.com/troainc/TROA-Bifrost-Bot-Dashboard-/commit/f30c42ea7653c4ee7e500c7c0d14649d8377938b).
+Reviewed November 30, 2026 through [433633dd71cb](https://github.com/troainc/TROA-Bifrost-Bot-Dashboard-/commit/433633dd71cb244816f8f21755fde42c1365373e).
 
-All 19 predecessor commits reachable from the public default branch at this cutoff are listed. They include documentation and merge records, not independent runtime releases. The successor documentation commit cannot contain its own hash.
+All 20 predecessor commits reachable from the public default branch at this cutoff are listed. They include documentation and merge records, not independent runtime releases. The successor documentation commit cannot contain its own hash.
 
 [Return to the changelog](CHANGELOG.md).
 
 | Commit | Date | Recorded change |
 | --- | --- | --- |
+| [433633dd71cb](https://github.com/troainc/TROA-Bifrost-Bot-Dashboard-/commit/433633dd71cb244816f8f21755fde42c1365373e) | 2026-11-30 | Document patched runtime and bounded Discord worker recovery |
 | [f30c42ea7653](https://github.com/troainc/TROA-Bifrost-Bot-Dashboard-/commit/f30c42ea7653c4ee7e500c7c0d14649d8377938b) | 2026-11-30 | docs: update Discord Master changelog through November 30 |
 | [58bdc3b4a1f3](https://github.com/troainc/TROA-Bifrost-Bot-Dashboard-/commit/58bdc3b4a1f32c94629275a3861c2776ce3b24ec) | 2026-10-13 | feat: update LOGS.md |
 | [a226095abbeb](https://github.com/troainc/TROA-Bifrost-Bot-Dashboard-/commit/a226095abbeb23d69cce16932036dcec0a0b16c0) | 2026-10-13 | feat: update CHANGELOG.md |

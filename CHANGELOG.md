@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 - GitHub notification choices and save reliability
+
+- Choose individual notification types in both repository selection and route editing. All supported updates is optional; unchecking a type on an All-events route creates an explicit selection. Empty selections cannot silently enable all notifications.
+- Save selected repositories directly without a separate Apply step. The main Save includes pending picker choices, and switching tabs retains them. Unselected routes and configured operator roles remain unchanged.
+- Acknowledge saves from committed settings and their revision. Delivery-history refreshes cannot overwrite drafts or replace the revision used to detect another operator's edits. Conflicting saves preserve the unsaved draft.
+- Add local React interaction and API regressions for individual choices, both Save actions, tab changes, save/readback, filtered signed events and late/concurrent refreshes. These use synthetic providers and do not establish a real Discord receipt.
+- Preserve authorization, private-summary opt-in, destination validation, encrypted credentials and existing delivery safeguards. No database migration or automatic notification replay is introduced. Saving settings or repeating an up-to-date push does not resend earlier commits.
+- Verification passes 184 source tests with one native-only skip, all 60 isolated PostgreSQL-stage checks, and production-container readiness/assets, non-root configuration writes and persistence after recreation. This includes five React interaction regressions and a signed-event API regression. Live Discord delivery remains a separate check.
+
 ## 2026-11-30 - Runtime security and worker recovery
 
 - Patch the tested container runtime to Node 22.23.5 and update compatible Discord, API, mail, image-processing and frontend dependencies. Keep PostgreSQL on major 16 and refresh the optional tunnel component. No public runtime/source package is published by this documentation update.

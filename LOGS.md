@@ -1,5 +1,12 @@
 # Public Repository Log
 
+## 2026-11-30 - GitHub selection and saving correction
+
+Document individual notification types, direct selection saves, retained tab
+choices and revision-safe history refreshes. Local React/API regression coverage
+uses synthetic providers. No private source, live configuration or member data is
+published; an actual GitHub-to-Discord receipt remains a separate acceptance check.
+
 ## 2026-11-30 - Runtime security and recovery documentation
 
 Updated public changelog and README with the private implementation's runtime patches, bounded database recovery and managed-worker retirement safeguards. No private source, configuration, member data or credentials are published. Validation uses local synthetic providers and isolated PostgreSQL; live availability is not guaranteed by automated tests.
