@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 - Runtime security and worker recovery
+
+- Patch the tested container runtime to Node 22.23.5 and update compatible Discord, API, mail, image-processing and frontend dependencies. Keep PostgreSQL on major 16 and refresh the optional tunnel component. No public runtime/source package is published by this documentation update.
+- Handle background database connection errors and add bounded connection/query deadlines. The approved npm audit moves from six moderate affected dependency entries to zero known vulnerabilities; this is not an operating-system scan or proof of absence of defects.
+- Recover sustained stale managed-worker heartbeats only after a startup grace period, durable enabled-state checks and confirmed retirement of the previous process. Database outages are unknown health; intentional stops and newer worker generations win over late callbacks. Existing backoff and circuit breaking remain in force.
+- Exit partial one-time Gateway initialization for a clean supervised start, bound graceful shutdown and keep uncertain provider sends out of automatic replay. Preserve existing authorization, encrypted configuration and stored history.
+- Add regression coverage for outages, stale/late callbacks, disabled intent, forced retirement, partial initialization and actual isolated PostgreSQL connection loss. Real guild behavior and prolonged availability remain separate acceptance checks.
+- Verification passes 178 source tests with the native-only case skipped there, and all 60 isolated PostgreSQL tests, including reconnection after idle-backend termination and server-enforced SQL cancellation. These checks use synthetic providers, not live guild mutations. The production image also passes readiness/assets, non-root configuration writes and persisted configuration/account access after recreation.
+
 ## 2026-11-30 - Public changelog reconciliation
 
 - Replace the October-only public status with a public-safe summary of the implemented Discord Master community, membership, feedback, GitHub notification and Auto Poster workflows described below.

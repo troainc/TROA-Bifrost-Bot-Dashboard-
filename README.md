@@ -18,7 +18,9 @@ The Discord workspace excludes retired Programs and First Contact surfaces. Sepa
 
 ## Validation and release status
 
-The latest naming implementation passed 165 source tests and 46 PostgreSQL-stage tests, including 18 focused Auto Poster cases, plus production-container readiness, assets, non-root permissions and configuration persistence checks. External providers are mocked in automated tests. Those results do not prove every real membership event, receiving-server permission, private-repository event, mobile interaction or Discord delivery.
+Runtime maintenance dated November 30 patches the tested Node 22 container baseline, handles database-pool interruptions and adds bounded recovery for a stale managed bot. An intentional Stop remains stopped; a database outage does not create replacement workers. See the [runtime maintenance entry](CHANGELOG.md) for scope and evidence limits.
+
+The latest runtime maintenance passes 178 source tests, with its native-only case explicitly skipped in that stage, and all 60 isolated PostgreSQL-stage tests. The database checks include real idle-backend termination/reconnection and SQL cancellation; external providers remain mocked. Those results do not prove every real membership event, receiving-server permission, private-repository event, mobile interaction or Discord delivery.
 
 This public repository contains product documentation only; it does not provide a public installation package or the proprietary runtime source. Features should be tested with the operator's approved setup before being treated as accepted for that deployment. No new public binary is announced by this documentation update.
 

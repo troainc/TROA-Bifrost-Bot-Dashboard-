@@ -1,5 +1,9 @@
 # Public Repository Log
 
+## 2026-11-30 - Runtime security and recovery documentation
+
+Updated public changelog and README with the private implementation's runtime patches, bounded database recovery and managed-worker retirement safeguards. No private source, configuration, member data or credentials are published. Validation uses local synthetic providers and isolated PostgreSQL; live availability is not guaranteed by automated tests.
+
 ## 2026-10-13 — Public documentation baseline
 - Added public-safe repository guidance, product context, README, and changelog.
 - No source, credentials, live configuration, release archive, or binary was published.
